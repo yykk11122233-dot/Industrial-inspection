@@ -1,0 +1,14 @@
+#原始数据集配置文件，供训练或数据准备脚本读取。
+path: data/raw
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names:
+  - crazing
+  - inclusion
+  - patches
+  - pitted_surface
+  - rolled_in_scale
+  - scratches

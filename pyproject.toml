@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "industrial-inspection"
+version = "0.1.0"
+description = "Industrial surface defect inspection desktop app and training pipeline."
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+dynamic = ["dependencies"]
+
+[project.scripts]
+industrial-inspection-check = "industrial_inspection.deploy_check:main"
+industrial-inspection-train = "industrial_inspection.training.train:main"
+industrial-inspection-prepare-data = "industrial_inspection.data.dataset_prepare:main"
+industrial-inspection-ablation = "industrial_inspection.training.ablation_study:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

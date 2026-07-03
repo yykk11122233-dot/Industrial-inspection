@@ -1,0 +1,33 @@
+QGroupBox {
+    border: 2px solid gray;
+    }
+/*PyQt 的 QSS 样式表，不是浏览器 CSS，但语法很像
+- 给 `QGroupBox` 设置边框。
+- 给 `groupBox`、`groupBox_2`、`groupBox_4` 设置浅色背景、边框和圆角。
+- 给 `SaveBtn`、`ExitBtn` 设置按钮背景和圆角。
+- 给 `#MainWindow` 设置浅蓝背景。
+
+主程序通过 `QSSLoader.read_qss_file()` 读取它，并应用到整个主窗口。
+*/
+QPushButton#SaveBtn{color:black;
+            background-color:rgb(210, 210, 210);
+            border-radius:6px}
+QGroupBox {
+    border: 2px solid gray;
+    }
+
+QGroupBox#groupBox,
+QGroupBox#groupBox_2,
+QGroupBox#groupBox_4{
+            background-color:rgb(236, 245, 243);
+            border: 2px solid rgb(116, 140, 135);
+            border-radius:6px}
+
+QPushButton#SaveBtn{color:black;
+            background-color:rgb(210, 210, 210);
+            border-radius:6px}
+QPushButton#ExitBtn{color:black;
+            background-color:rgb(210, 210, 210);
+            border-radius:6px}
+
+#MainWindow{background-color:rgb(173, 216, 230);}
